@@ -1,0 +1,14 @@
+python-dotenv
+serpapi
+requests==2.31.0
+langchain
+langchain-openai
+langchain-community
+openai
+wikipedia
+duckduckgo-search
+langchain_google_genai
+ddgs
+google-search-results
+urllib3==1.26.16
+datetime
